@@ -1,0 +1,10 @@
+<?php
+
+  // public name of the game (internal project name is "battlezone"; the
+  // public name/domain is still undecided, see GAME-DESIGN.md chap. 11)
+  $appPublicName = 'BATTLEZONE';
+
+  $dbHostname = 'localhost';
+  $dbName = 'battlezone';
+  $dbUser = 'your-user-name';
+  $dbPassword = 'your-password';

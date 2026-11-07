@@ -1,0 +1,11 @@
+{
+    "standalone": [
+        "svision/js/platform/vector/atari/avg.js",
+        "svision/js/platform/vector/atari/mathbox.js",
+        "trig.js",
+        "game.js",
+        "battlefield.js",
+        "gameWorker.js",
+        "stlViewer.js"
+    ]
+}
