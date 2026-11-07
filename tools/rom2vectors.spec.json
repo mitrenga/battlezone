@@ -1,0 +1,84 @@
+{
+ "romDir": "../sources/rom/bzone",
+ "roms": [
+  {"file": "036422-01.bc3", "address": "3000", "note": "vector ROM: AVG program + shapes"},
+  {"file": "036421-01.a3",  "address": "3800"},
+  {"file": "036414-02.e1",  "address": "5000", "note": "program ROM (rev 2)"},
+  {"file": "036413-01.h1",  "address": "5800"},
+  {"file": "036412-01.j1",  "address": "6000"},
+  {"file": "036411-01.k1",  "address": "6800"},
+  {"file": "036410-01.lm1", "address": "7000"},
+  {"file": "036409-01.n1",  "address": "7800"}
+ ],
+ "avgBase": "2000",
+ "background": {
+  "output": "../data/background.json",
+  "horizon": "3000",
+  "mountainsTable": "3006"
+ },
+ "hud": {
+  "output": "../data/hud.json",
+  "pieces": {
+   "crosshair":       {"address": "34CC", "note": "MTNS:XCROSS — no target, intensity 6"},
+   "crosshairTarget": {"address": "3500", "note": "MTNS:XCROS1 — enemy in the sights, intensity 14 with 40-unit stubs at 6"},
+   "radarRing":       {"address": "353C", "note": "MTNS:RDRING — drawn at the radar centre (0, +316)"},
+   "tankIcon":        {"address": "3568", "note": "vg_life_icon: the tank of the lives, one per life from (+128, +360); $3590 is only a JSRL to it that falls into the cracks"},
+   "cracks":          {"table": "36F8", "count": 8, "note": "MTNS:CRACK0..7 — the windshield cracks, parts 0..7, intensity 12"},
+   "shotExplosion":   {"address": "347A", "scaleB": 1, "note": "MTNS:EXPIC — 10 dots at intensity 14; the game scales it with SCAL B = 1 + (scale>>6)"}
+  },
+  "layout": {
+   "note": "disasm_notes 6: AVG coordinates, CNTR = (0,0), y up; text headers hold X/4, Y/4",
+   "radarCentre": {"x": 0, "y": 316},
+   "radarMarks": {"radius": 68, "innerRadius": 60, "size": 8},
+   "radarSweep": {"length": 63, "stepPerFrame": 11},
+   "lives": {"x": 128, "y": 360},
+   "texts": {
+    "SCORE":                   {"x": 128,  "y": 320, "half": false},
+    "HIGH SCORE":              {"x": 128,  "y": 280, "half": true},
+    "ENEMY IN RANGE":          {"x": -440, "y": 360, "half": false},
+    "MOTION BLOCKED BY OBJECT":{"x": -440, "y": 328, "half": false},
+    "ENEMY TO":                {"x": -440, "y": 296, "half": false},
+    "GAME OVER":               {"x": -112, "y": 96,  "half": false},
+    "PRESS START":             {"x": -136, "y": 0,   "half": false},
+    "(C)(P) ATARI 1980":       {"x": -168, "y": -240, "half": false},
+    "GREAT SCORE":             {"x": -256, "y": 96,  "half": false, "note": "MAC:L1MSG; LINE2 follows it on the same line at half size"},
+    "ENTER YOUR INITIALS":     {"x": 28,   "y": 104, "half": true,  "note": "MAC:L2MSG"},
+    "CHANGE LETTER WITH RIGHT HAND CONTROLLER": {"x": -240, "y": 64, "half": true, "note": "MAC:L3MSG"},
+    "SELECT LETTER WITH FIRE BUTTON": {"x": -180, "y": 32, "half": true, "note": "MAC:L4MSG"},
+    "HIGH SCORES":             {"x": -112, "y": 160, "half": false, "note": "MAC:HISMSG, the head of the table (DISTBL)"},
+    "BONUS TANK AT ":          {"x": -348, "y": -280, "half": false, "note": "MAC:BONMSG, then the threshold's two digits and '000 AND 100000' (BONMS1)"}
+   },
+   "initials": {"x": -72, "y": -72, "note": "MAC:HISCRE: CNTR, VGVTR(-18, -18) x 4, the three letters at full size"},
+   "hiScoreRows": {"x": -128, "y": 120, "pitch": -40, "note": "MAC:DISTBL: CNTR, VGVTR(-32, 30) x 4, a row every -10 x 4: four digits with the zeros blanked, '000 ', the initials, a blank and the tank icon from 100 000"}
+  }
+ },
+ "font": {
+  "output": "../data/font.json",
+  "table": "33F0",
+  "codes": [" ", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9",
+            "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z",
+            " ", "-", "©", "℗"],
+  "cellWidth": 16,
+  "cellHeight": 24,
+  "advance": 24
+ },
+ "shapes": {
+  "output": "../data/shapes.json",
+  "vertexTable": "388E",
+  "codeTable": "7472",
+  "count": 44,
+  "empty": [34, 35],
+  "commands": ["dot", "intensity", "move", "centreMove", "draw", "shotExplosion", "nop"],
+  "names": ["narrowPyramid", "tallBox", "slowTank", "projectile",
+            "rearTread0", "rearTread1", "rearTread2", "rearTread3", "frontTread0", "frontTread1", "frontTread2", "frontTread3",
+            "widePyramid", "radarAntenna", "shotExplosion", "lowBox",
+            "debris0", "debris1", "debris2", "radarAntenna2", "debris1b", "debris0b", "missile", "logoBa",
+            "debris1c", "debris4", "debris0c", "debris5", "debris0d", "debris4b", "logoTtle", "logoZone",
+            "saucer", "supertank", "", "",
+            "splash0", "splash1", "splash2", "splash3", "splash4", "splash5", "splash6", "splash7"],
+  "patches": [
+   {"shape": 33, "at": 44, "code": [["move", 19], ["draw", 20]],
+    "note": "MAC:TR7OBJ draws only three of the barrel's four long edges; the top left one (vertices $13-$14) is added before the antenna's SBRITE 0E0 (notes 10.26, 2026-09-16)"}
+  ]
+ }
+}

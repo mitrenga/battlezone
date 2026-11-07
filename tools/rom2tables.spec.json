@@ -1,0 +1,33 @@
+{
+ "note": "Game tables of Battlezone in the ROM set (sources/docs/disasm_notes.md 3.2, 4, 9.7, 9.8; BZONE.MAC / BZMTNS.MAC labels). Addresses found by matching the assembled bytes against the source listings; the ROM files and load addresses are those of rom2vectors.spec.json.",
+ "romDir": "../sources/rom/bzone",
+ "roms": [
+  {"file": "036422-01.bc3", "address": "3000"},
+  {"file": "036421-01.a3",  "address": "3800"},
+  {"file": "036414-02.e1",  "address": "5000"},
+  {"file": "036413-01.h1",  "address": "5800"},
+  {"file": "036412-01.j1",  "address": "6000"},
+  {"file": "036411-01.k1",  "address": "6800"},
+  {"file": "036410-01.lm1", "address": "7000"},
+  {"file": "036409-01.n1",  "address": "7800"}
+ ],
+ "output": "../data/tables.json",
+ "tables": {
+  "sin":          {"address": "5E77", "type": "uint16", "count": 65,  "note": "MAC SIN 99$: 32768*sin(n*90/64), first quadrant, 1.15 (notes 3.2)"},
+  "arctan":       {"address": "3785", "type": "uint8",  "count": 256, "note": "MTNS:ARCTAN: index = 0.8 fraction min/max, value 0..$20 = 0..45 degrees"},
+  "obstacleTypes":{"address": "3FCC", "type": "uint8",  "count": 42,  "note": "MTNS:PTBLO1: 21 x (type, facing), $FF ends (notes 9.8)"},
+  "obstacleZ":    {"address": "7681", "type": "int16",  "count": 21,  "note": "MAC:PTBLX1 (.NWORD = value*4): the forward coordinate (McFadden Z)"},
+  "obstacleX":    {"address": "76AB", "type": "int16",  "count": 21,  "note": "MAC:PTBLY1: the side coordinate (McFadden X, + left)"},
+  "debrisVZ":     {"address": "3FAE", "type": "int16",  "count": 6,   "note": "MTNS:EXPTBX (*4): forward velocity of the six pieces per frame"},
+  "debrisVX":     {"address": "3FBA", "type": "int16",  "count": 6,   "note": "MTNS:EXPTBY (*4): side velocity"},
+  "debrisVY":     {"address": "3FC6", "type": "uint8",  "count": 6,   "note": "MTNS:IZVEL: initial upward velocity (high byte), gravity -4 a frame"},
+  "shellRadius":  {"address": "6139", "type": "uint8",  "count": 16,  "note": "MAC:PRXTBL: shell x obstacle, by type, compared with distance/4; 0 = the shell flies through (notes 9.7)"},
+  "unitRadius":   {"address": "6995", "type": "uint16", "count": 16,  "note": "MAC:PROXTB: enemy unit x obstacle, by type; the player uses $480 for all"},
+  "bonusLife":    {"address": "3886", "type": "uint8",  "count": 4,   "note": "MTNS:BONTBL: BCD threshold-1 in thousands by DIP bits 5:4, 0 = never (notes 9.1)"},
+  "missileLevel": {"address": "388A", "type": "uint8",  "count": 4,   "note": "MTNS:MISLVL: BCD score in thousands from which missiles come, by DIP bits 3:2"},
+  "hiScoreInitials": {"address": "7B7F", "type": "uint8", "count": 30, "note": "the power-on high score list (dis $7B7F hs_def_initials): 10 x 3 letter codes (code/2 = index of the font's code list: $16 = A .. $48 = Z, $4A = space); every entry scores 5 000 (notes 1.3)"},
+  "soundPointers":{"address": "7864", "type": "uint8",  "count": 32,  "note": "SOUN:PNTRS: 8 effects (bit 0 RBEEP .. bit 7 SUPBON) x 4 streams (AUDF1, AUDC1, AUDF2, AUDC2): offset of the stream's chunks from SOUND, 0 = the stream is not touched (notes 7.2)"},
+  "soundControl": {"address": "7884", "type": "uint8",  "count": 2,   "note": "SOUN:AUDCV (written to AUDCTL every NMI), SOUN:IDLEV (written to an idle stream's register)"},
+  "soundData":    {"address": "7886", "type": "uint8",  "count": 255, "note": "SOUN:SOUND .. SNDON-1: the chunks (start, ticks a step, signed step, steps; a chunk with 0 ticks ends the stream), SOUND itself at offset 0 (notes 7.3, BZSOUN.MAC)"}
+ }
+}

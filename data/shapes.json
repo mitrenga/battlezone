@@ -1,0 +1,5786 @@
+{
+ "note": "The 44 object shapes (disasm_notes 4): vertex tables (byte 0 = 1 + 6 x count, then int16 in ROM order Z, X, Y; values as stored — .NWORD stores value x4, and X/Z are kept doubled for the math box) and the drawing code (byte VVVVVCCC: vertex index, command).",
+ "commands": [
+  "dot",
+  "intensity",
+  "move",
+  "centreMove",
+  "draw",
+  "shotExplosion",
+  "nop"
+ ],
+ "shapes": [
+  {
+   "type": 0,
+   "name": "narrowPyramid",
+   "vertices": [
+    {
+     "z": -512,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": -512,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 512,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 512,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": 0,
+     "x": 0,
+     "y": 320
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    }
+   ],
+   "vertexAddress": "0x38e6",
+   "codeAddress": "0x74cb"
+  },
+  {
+   "type": 1,
+   "name": "tallBox",
+   "vertices": [
+    {
+     "z": -512,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": -512,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 512,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 512,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": -512,
+     "x": -512,
+     "y": 320
+    },
+    {
+     "z": -512,
+     "x": 512,
+     "y": 320
+    },
+    {
+     "z": 512,
+     "x": 512,
+     "y": 320
+    },
+    {
+     "z": 512,
+     "x": -512,
+     "y": 320
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3905",
+   "codeAddress": "0x74d7"
+  },
+  {
+   "type": 2,
+   "name": "slowTank",
+   "vertices": [
+    {
+     "z": -736,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": -736,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 968,
+     "x": 512,
+     "y": -320
+    },
+    {
+     "z": 968,
+     "x": -512,
+     "y": -320
+    },
+    {
+     "z": -1024,
+     "x": -568,
+     "y": -208
+    },
+    {
+     "z": -1024,
+     "x": 568,
+     "y": -208
+    },
+    {
+     "z": 1248,
+     "x": 568,
+     "y": -208
+    },
+    {
+     "z": 1248,
+     "x": -568,
+     "y": -208
+    },
+    {
+     "z": -680,
+     "x": -344,
+     "y": -120
+    },
+    {
+     "z": -680,
+     "x": 344,
+     "y": -120
+    },
+    {
+     "z": 680,
+     "x": 344,
+     "y": -120
+    },
+    {
+     "z": 680,
+     "x": -344,
+     "y": -120
+    },
+    {
+     "z": -512,
+     "x": -168,
+     "y": 48
+    },
+    {
+     "z": -512,
+     "x": 168,
+     "y": 48
+    },
+    {
+     "z": -128,
+     "x": -40,
+     "y": -8
+    },
+    {
+     "z": -128,
+     "x": 40,
+     "y": -8
+    },
+    {
+     "z": 128,
+     "x": 40,
+     "y": -48
+    },
+    {
+     "z": 128,
+     "x": -40,
+     "y": -48
+    },
+    {
+     "z": 1120,
+     "x": 40,
+     "y": -8
+    },
+    {
+     "z": 1120,
+     "x": 40,
+     "y": -48
+    },
+    {
+     "z": 1120,
+     "x": -40,
+     "y": -8
+    },
+    {
+     "z": 1120,
+     "x": -40,
+     "y": -48
+    },
+    {
+     "z": -512,
+     "x": 0,
+     "y": 48
+    },
+    {
+     "z": -512,
+     "x": 0,
+     "y": 80
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 23
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    }
+   ],
+   "vertexAddress": "0x3955",
+   "codeAddress": "0x74e9"
+  },
+  {
+   "type": 3,
+   "name": "projectile",
+   "vertices": [
+    {
+     "z": -40,
+     "x": -40,
+     "y": -48
+    },
+    {
+     "z": -40,
+     "x": -40,
+     "y": -8
+    },
+    {
+     "z": -40,
+     "x": 40,
+     "y": -8
+    },
+    {
+     "z": -40,
+     "x": 40,
+     "y": -48
+    },
+    {
+     "z": 80,
+     "x": 0,
+     "y": -28
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    }
+   ],
+   "vertexAddress": "0x3936",
+   "codeAddress": "0x7519"
+  },
+  {
+   "type": 4,
+   "name": "rearTread0",
+   "vertices": [
+    {
+     "z": -948,
+     "x": -552,
+     "y": -236
+    },
+    {
+     "z": -948,
+     "x": 552,
+     "y": -236
+    },
+    {
+     "z": -844,
+     "x": -536,
+     "y": -276
+    },
+    {
+     "z": -844,
+     "x": 536,
+     "y": -276
+    },
+    {
+     "z": -736,
+     "x": -516,
+     "y": -316
+    },
+    {
+     "z": -736,
+     "x": 516,
+     "y": -316
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3a55",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 5,
+   "name": "rearTread1",
+   "vertices": [
+    {
+     "z": -972,
+     "x": -556,
+     "y": -228
+    },
+    {
+     "z": -972,
+     "x": 556,
+     "y": -228
+    },
+    {
+     "z": -868,
+     "x": -540,
+     "y": -268
+    },
+    {
+     "z": -868,
+     "x": 540,
+     "y": -268
+    },
+    {
+     "z": -764,
+     "x": -520,
+     "y": -308
+    },
+    {
+     "z": -764,
+     "x": 520,
+     "y": -308
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3a30",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 6,
+   "name": "rearTread2",
+   "vertices": [
+    {
+     "z": -1000,
+     "x": -564,
+     "y": -216
+    },
+    {
+     "z": -1000,
+     "x": 564,
+     "y": -216
+    },
+    {
+     "z": -896,
+     "x": -544,
+     "y": -256
+    },
+    {
+     "z": -896,
+     "x": 544,
+     "y": -256
+    },
+    {
+     "z": -792,
+     "x": -528,
+     "y": -296
+    },
+    {
+     "z": -792,
+     "x": 528,
+     "y": -296
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3a0b",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 7,
+   "name": "rearTread3",
+   "vertices": [
+    {
+     "z": -1024,
+     "x": -568,
+     "y": -208
+    },
+    {
+     "z": -1024,
+     "x": 568,
+     "y": -208
+    },
+    {
+     "z": -920,
+     "x": -548,
+     "y": -248
+    },
+    {
+     "z": -920,
+     "x": 548,
+     "y": -248
+    },
+    {
+     "z": -816,
+     "x": -532,
+     "y": -288
+    },
+    {
+     "z": -816,
+     "x": 532,
+     "y": -288
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x39e6",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 8,
+   "name": "frontTread0",
+   "vertices": [
+    {
+     "z": 1248,
+     "x": -568,
+     "y": -208
+    },
+    {
+     "z": 1248,
+     "x": 568,
+     "y": -208
+    },
+    {
+     "z": 1152,
+     "x": -548,
+     "y": -248
+    },
+    {
+     "z": 1152,
+     "x": 548,
+     "y": -248
+    },
+    {
+     "z": 1056,
+     "x": -532,
+     "y": -288
+    },
+    {
+     "z": 1056,
+     "x": 532,
+     "y": -288
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3a7a",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 9,
+   "name": "frontTread1",
+   "vertices": [
+    {
+     "z": 1224,
+     "x": -564,
+     "y": -216
+    },
+    {
+     "z": 1224,
+     "x": 564,
+     "y": -216
+    },
+    {
+     "z": 1128,
+     "x": -544,
+     "y": -256
+    },
+    {
+     "z": 1128,
+     "x": 544,
+     "y": -256
+    },
+    {
+     "z": 1032,
+     "x": -528,
+     "y": -296
+    },
+    {
+     "z": 1032,
+     "x": 528,
+     "y": -296
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3a9f",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 10,
+   "name": "frontTread2",
+   "vertices": [
+    {
+     "z": 1200,
+     "x": -556,
+     "y": -228
+    },
+    {
+     "z": 1200,
+     "x": 556,
+     "y": -228
+    },
+    {
+     "z": 1104,
+     "x": -540,
+     "y": -268
+    },
+    {
+     "z": 1104,
+     "x": 540,
+     "y": -268
+    },
+    {
+     "z": 1008,
+     "x": -520,
+     "y": -308
+    },
+    {
+     "z": 1008,
+     "x": 520,
+     "y": -308
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3ac4",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 11,
+   "name": "frontTread3",
+   "vertices": [
+    {
+     "z": 1176,
+     "x": -552,
+     "y": -236
+    },
+    {
+     "z": 1176,
+     "x": 552,
+     "y": -236
+    },
+    {
+     "z": 1080,
+     "x": -536,
+     "y": -276
+    },
+    {
+     "z": 1080,
+     "x": 536,
+     "y": -276
+    },
+    {
+     "z": 984,
+     "x": -516,
+     "y": -316
+    },
+    {
+     "z": 984,
+     "x": 516,
+     "y": -316
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    }
+   ],
+   "vertexAddress": "0x3ae9",
+   "codeAddress": "0x7525"
+  },
+  {
+   "type": 12,
+   "name": "widePyramid",
+   "vertices": [
+    {
+     "z": -800,
+     "x": -800,
+     "y": -320
+    },
+    {
+     "z": -800,
+     "x": 800,
+     "y": -320
+    },
+    {
+     "z": 800,
+     "x": 800,
+     "y": -320
+    },
+    {
+     "z": 800,
+     "x": -800,
+     "y": -320
+    },
+    {
+     "z": 0,
+     "x": 0,
+     "y": 400
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    }
+   ],
+   "vertexAddress": "0x3c3b",
+   "codeAddress": "0x74cb"
+  },
+  {
+   "type": 13,
+   "name": "radarAntenna",
+   "vertices": [
+    {
+     "z": 0,
+     "x": -80,
+     "y": 80
+    },
+    {
+     "z": 80,
+     "x": -160,
+     "y": 100
+    },
+    {
+     "z": 80,
+     "x": -160,
+     "y": 120
+    },
+    {
+     "z": 0,
+     "x": -80,
+     "y": 140
+    },
+    {
+     "z": 0,
+     "x": 80,
+     "y": 80
+    },
+    {
+     "z": 80,
+     "x": 160,
+     "y": 100
+    },
+    {
+     "z": 80,
+     "x": 160,
+     "y": 120
+    },
+    {
+     "z": 0,
+     "x": 80,
+     "y": 140
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b0e",
+   "codeAddress": "0x752d"
+  },
+  {
+   "type": 14,
+   "name": "shotExplosion",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 0,
+     "y": 0
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 5,
+     "cmdName": "shotExplosion",
+     "vertex": 0
+    }
+   ],
+   "vertexAddress": "0x3b3f",
+   "codeAddress": "0x753b"
+  },
+  {
+   "type": 15,
+   "name": "lowBox",
+   "vertices": [
+    {
+     "z": -640,
+     "x": -640,
+     "y": -320
+    },
+    {
+     "z": -640,
+     "x": 640,
+     "y": -320
+    },
+    {
+     "z": 640,
+     "x": 640,
+     "y": -320
+    },
+    {
+     "z": 640,
+     "x": -640,
+     "y": -320
+    },
+    {
+     "z": -640,
+     "x": -640,
+     "y": -40
+    },
+    {
+     "z": -640,
+     "x": 640,
+     "y": -40
+    },
+    {
+     "z": 640,
+     "x": 640,
+     "y": -40
+    },
+    {
+     "z": 640,
+     "x": -640,
+     "y": -40
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3c5a",
+   "codeAddress": "0x74d7"
+  },
+  {
+   "type": 16,
+   "name": "debris0",
+   "vertices": [
+    {
+     "z": 220,
+     "x": 0,
+     "y": -272
+    },
+    {
+     "z": -320,
+     "x": -80,
+     "y": -188
+    },
+    {
+     "z": 340,
+     "x": 80,
+     "y": -96
+    },
+    {
+     "z": -184,
+     "x": 0,
+     "y": -356
+    },
+    {
+     "z": -124,
+     "x": -80,
+     "y": -256
+    },
+    {
+     "z": -116,
+     "x": 80,
+     "y": -208
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b9b",
+   "codeAddress": "0x755c"
+  },
+  {
+   "type": 17,
+   "name": "debris1",
+   "vertices": [
+    {
+     "z": -240,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -376,
+     "x": 64,
+     "y": -280
+    },
+    {
+     "z": 720,
+     "x": 160,
+     "y": -384
+    },
+    {
+     "z": 640,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -40,
+     "x": -64,
+     "y": -80
+    },
+    {
+     "z": 0,
+     "x": 32,
+     "y": -60
+    },
+    {
+     "z": 56,
+     "x": -160,
+     "y": -200
+    },
+    {
+     "z": 120,
+     "x": 200,
+     "y": -240
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    }
+   ],
+   "vertexAddress": "0x3bc0",
+   "codeAddress": "0x756a"
+  },
+  {
+   "type": 18,
+   "name": "debris2",
+   "vertices": [
+    {
+     "z": -588,
+     "x": -344,
+     "y": -148
+    },
+    {
+     "z": -588,
+     "x": 344,
+     "y": -148
+    },
+    {
+     "z": 588,
+     "x": 344,
+     "y": -488
+    },
+    {
+     "z": 588,
+     "x": -344,
+     "y": -488
+    },
+    {
+     "z": -272,
+     "x": -168,
+     "y": -48
+    },
+    {
+     "z": -272,
+     "x": 168,
+     "y": -48
+    },
+    {
+     "z": 0,
+     "x": -40,
+     "y": -188
+    },
+    {
+     "z": 0,
+     "x": 40,
+     "y": -188
+    },
+    {
+     "z": 180,
+     "x": 40,
+     "y": -288
+    },
+    {
+     "z": 180,
+     "x": -40,
+     "y": -288
+    },
+    {
+     "z": 1080,
+     "x": 40,
+     "y": -500
+    },
+    {
+     "z": 1040,
+     "x": 40,
+     "y": -536
+    },
+    {
+     "z": 1080,
+     "x": -40,
+     "y": -500
+    },
+    {
+     "z": 1040,
+     "x": -40,
+     "y": -536
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    }
+   ],
+   "vertexAddress": "0x3b46",
+   "codeAddress": "0x753e"
+  },
+  {
+   "type": 19,
+   "name": "radarAntenna2",
+   "vertices": [
+    {
+     "z": 0,
+     "x": -80,
+     "y": 80
+    },
+    {
+     "z": 80,
+     "x": -160,
+     "y": 100
+    },
+    {
+     "z": 80,
+     "x": -160,
+     "y": 120
+    },
+    {
+     "z": 0,
+     "x": -80,
+     "y": 140
+    },
+    {
+     "z": 0,
+     "x": 80,
+     "y": 80
+    },
+    {
+     "z": 80,
+     "x": 160,
+     "y": 100
+    },
+    {
+     "z": 80,
+     "x": 160,
+     "y": 120
+    },
+    {
+     "z": 0,
+     "x": 80,
+     "y": 140
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b0e",
+   "codeAddress": "0x752d"
+  },
+  {
+   "type": 20,
+   "name": "debris1b",
+   "vertices": [
+    {
+     "z": -240,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -376,
+     "x": 64,
+     "y": -280
+    },
+    {
+     "z": 720,
+     "x": 160,
+     "y": -384
+    },
+    {
+     "z": 640,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -40,
+     "x": -64,
+     "y": -80
+    },
+    {
+     "z": 0,
+     "x": 32,
+     "y": -60
+    },
+    {
+     "z": 56,
+     "x": -160,
+     "y": -200
+    },
+    {
+     "z": 120,
+     "x": 200,
+     "y": -240
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    }
+   ],
+   "vertexAddress": "0x3bc0",
+   "codeAddress": "0x756a"
+  },
+  {
+   "type": 21,
+   "name": "debris0b",
+   "vertices": [
+    {
+     "z": 220,
+     "x": 0,
+     "y": -272
+    },
+    {
+     "z": -320,
+     "x": -80,
+     "y": -188
+    },
+    {
+     "z": 340,
+     "x": 80,
+     "y": -96
+    },
+    {
+     "z": -184,
+     "x": 0,
+     "y": -356
+    },
+    {
+     "z": -124,
+     "x": -80,
+     "y": -256
+    },
+    {
+     "z": -116,
+     "x": 80,
+     "y": -208
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b9b",
+   "codeAddress": "0x755c"
+  },
+  {
+   "type": 22,
+   "name": "missile",
+   "vertices": [
+    {
+     "z": -384,
+     "x": 144,
+     "y": 0
+    },
+    {
+     "z": -384,
+     "x": 72,
+     "y": 48
+    },
+    {
+     "z": -384,
+     "x": -72,
+     "y": 48
+    },
+    {
+     "z": -384,
+     "x": -144,
+     "y": 0
+    },
+    {
+     "z": -384,
+     "x": -72,
+     "y": -48
+    },
+    {
+     "z": -384,
+     "x": 72,
+     "y": -48
+    },
+    {
+     "z": -96,
+     "x": 288,
+     "y": 0
+    },
+    {
+     "z": -96,
+     "x": 192,
+     "y": 96
+    },
+    {
+     "z": -96,
+     "x": -192,
+     "y": 96
+    },
+    {
+     "z": -96,
+     "x": -288,
+     "y": 0
+    },
+    {
+     "z": -96,
+     "x": -192,
+     "y": -96
+    },
+    {
+     "z": -96,
+     "x": 192,
+     "y": -96
+    },
+    {
+     "z": 1152,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "z": 1392,
+     "x": 0,
+     "y": 0
+    },
+    {
+     "z": -144,
+     "x": -144,
+     "y": -168
+    },
+    {
+     "z": -144,
+     "x": 144,
+     "y": -168
+    },
+    {
+     "z": 144,
+     "x": 144,
+     "y": -168
+    },
+    {
+     "z": 144,
+     "x": -144,
+     "y": -168
+    },
+    {
+     "z": -48,
+     "x": -48,
+     "y": -92
+    },
+    {
+     "z": -48,
+     "x": 48,
+     "y": -92
+    },
+    {
+     "z": 48,
+     "x": 48,
+     "y": -84
+    },
+    {
+     "z": 48,
+     "x": -48,
+     "y": -84
+    },
+    {
+     "z": -96,
+     "x": 0,
+     "y": 96
+    },
+    {
+     "z": 528,
+     "x": 72,
+     "y": 48
+    },
+    {
+     "z": 528,
+     "x": -72,
+     "y": 48
+    },
+    {
+     "z": 48,
+     "x": 0,
+     "y": 144
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 13
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 24
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 23
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 24
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 25
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 23
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 25
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 1
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    }
+   ],
+   "vertexAddress": "0x3c8b",
+   "codeAddress": "0x757c"
+  },
+  {
+   "type": 23,
+   "name": "logoBa",
+   "vertices": [
+    {
+     "z": 224,
+     "x": 5120,
+     "y": 32
+    },
+    {
+     "z": 224,
+     "x": 3840,
+     "y": 32
+    },
+    {
+     "z": 672,
+     "x": 3200,
+     "y": 88
+    },
+    {
+     "z": 1120,
+     "x": 3520,
+     "y": 144
+    },
+    {
+     "z": 1600,
+     "x": 3200,
+     "y": 200
+    },
+    {
+     "z": 2048,
+     "x": 3840,
+     "y": 256
+    },
+    {
+     "z": 2048,
+     "x": 5120,
+     "y": 256
+    },
+    {
+     "z": 672,
+     "x": 4480,
+     "y": 88
+    },
+    {
+     "z": 672,
+     "x": 4160,
+     "y": 88
+    },
+    {
+     "z": 1120,
+     "x": 4480,
+     "y": 144
+    },
+    {
+     "z": 1600,
+     "x": 4160,
+     "y": 200
+    },
+    {
+     "z": 1600,
+     "x": 4480,
+     "y": 200
+    },
+    {
+     "z": 224,
+     "x": 3200,
+     "y": 32
+    },
+    {
+     "z": 32,
+     "x": 2240,
+     "y": 88
+    },
+    {
+     "z": 224,
+     "x": 1280,
+     "y": 32
+    },
+    {
+     "z": 2048,
+     "x": 2240,
+     "y": 256
+    },
+    {
+     "z": 896,
+     "x": 2560,
+     "y": 112
+    },
+    {
+     "z": 1024,
+     "x": 2240,
+     "y": 128
+    },
+    {
+     "z": 896,
+     "x": 1920,
+     "y": 112
+    },
+    {
+     "z": 1344,
+     "x": 2240,
+     "y": 168
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    }
+   ],
+   "vertexAddress": "0x76d5",
+   "codeAddress": "0x762f"
+  },
+  {
+   "type": 24,
+   "name": "debris1c",
+   "vertices": [
+    {
+     "z": -240,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -376,
+     "x": 64,
+     "y": -280
+    },
+    {
+     "z": 720,
+     "x": 160,
+     "y": -384
+    },
+    {
+     "z": 640,
+     "x": -120,
+     "y": -320
+    },
+    {
+     "z": -40,
+     "x": -64,
+     "y": -80
+    },
+    {
+     "z": 0,
+     "x": 32,
+     "y": -60
+    },
+    {
+     "z": 56,
+     "x": -160,
+     "y": -200
+    },
+    {
+     "z": 120,
+     "x": 200,
+     "y": -240
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    }
+   ],
+   "vertexAddress": "0x3bc0",
+   "codeAddress": "0x756a"
+  },
+  {
+   "type": 25,
+   "name": "debris4",
+   "vertices": [
+    {
+     "z": -300,
+     "x": -72,
+     "y": -184
+    },
+    {
+     "z": -232,
+     "x": -168,
+     "y": -184
+    },
+    {
+     "z": -232,
+     "x": -272,
+     "y": -236
+    },
+    {
+     "z": -300,
+     "x": -272,
+     "y": -284
+    },
+    {
+     "z": -96,
+     "x": 168,
+     "y": -204
+    },
+    {
+     "z": 40,
+     "x": 12,
+     "y": -192
+    },
+    {
+     "z": 40,
+     "x": -260,
+     "y": -324
+    },
+    {
+     "z": -96,
+     "x": -232,
+     "y": -404
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 1
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    }
+   ],
+   "vertexAddress": "0x3c0a",
+   "codeAddress": "0x75e6"
+  },
+  {
+   "type": 26,
+   "name": "debris0c",
+   "vertices": [
+    {
+     "z": 220,
+     "x": 0,
+     "y": -272
+    },
+    {
+     "z": -320,
+     "x": -80,
+     "y": -188
+    },
+    {
+     "z": 340,
+     "x": 80,
+     "y": -96
+    },
+    {
+     "z": -184,
+     "x": 0,
+     "y": -356
+    },
+    {
+     "z": -124,
+     "x": -80,
+     "y": -256
+    },
+    {
+     "z": -116,
+     "x": 80,
+     "y": -208
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b9b",
+   "codeAddress": "0x755c"
+  },
+  {
+   "type": 27,
+   "name": "debris5",
+   "vertices": [
+    {
+     "z": -80,
+     "x": -12,
+     "y": -288
+    },
+    {
+     "z": 472,
+     "x": 112,
+     "y": -432
+    },
+    {
+     "z": 800,
+     "x": -44,
+     "y": 12
+    },
+    {
+     "z": 88,
+     "x": -16,
+     "y": -268
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3bf1",
+   "codeAddress": "0x75dc"
+  },
+  {
+   "type": 28,
+   "name": "debris0d",
+   "vertices": [
+    {
+     "z": 220,
+     "x": 0,
+     "y": -272
+    },
+    {
+     "z": -320,
+     "x": -80,
+     "y": -188
+    },
+    {
+     "z": 340,
+     "x": 80,
+     "y": -96
+    },
+    {
+     "z": -184,
+     "x": 0,
+     "y": -356
+    },
+    {
+     "z": -124,
+     "x": -80,
+     "y": -256
+    },
+    {
+     "z": -116,
+     "x": 80,
+     "y": -208
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    }
+   ],
+   "vertexAddress": "0x3b9b",
+   "codeAddress": "0x755c"
+  },
+  {
+   "type": 29,
+   "name": "debris4b",
+   "vertices": [
+    {
+     "z": -300,
+     "x": -72,
+     "y": -184
+    },
+    {
+     "z": -232,
+     "x": -168,
+     "y": -184
+    },
+    {
+     "z": -232,
+     "x": -272,
+     "y": -236
+    },
+    {
+     "z": -300,
+     "x": -272,
+     "y": -284
+    },
+    {
+     "z": -96,
+     "x": 168,
+     "y": -204
+    },
+    {
+     "z": 40,
+     "x": 12,
+     "y": -192
+    },
+    {
+     "z": 40,
+     "x": -260,
+     "y": -324
+    },
+    {
+     "z": -96,
+     "x": -232,
+     "y": -404
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 1
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    }
+   ],
+   "vertexAddress": "0x3c0a",
+   "codeAddress": "0x75e6"
+  },
+  {
+   "type": 30,
+   "name": "logoTtle",
+   "vertices": [
+    {
+     "z": 224,
+     "x": 640,
+     "y": 32
+    },
+    {
+     "z": 1600,
+     "x": 320,
+     "y": 200
+    },
+    {
+     "z": 1600,
+     "x": -640,
+     "y": 200
+    },
+    {
+     "z": 224,
+     "x": -960,
+     "y": 32
+    },
+    {
+     "z": 1600,
+     "x": -1280,
+     "y": 200
+    },
+    {
+     "z": 1600,
+     "x": -2240,
+     "y": 200
+    },
+    {
+     "z": 224,
+     "x": -2240,
+     "y": 32
+    },
+    {
+     "z": 224,
+     "x": -3840,
+     "y": 32
+    },
+    {
+     "z": 448,
+     "x": -5440,
+     "y": 56
+    },
+    {
+     "z": 672,
+     "x": -4480,
+     "y": 88
+    },
+    {
+     "z": 896,
+     "x": -4480,
+     "y": 112
+    },
+    {
+     "z": 1120,
+     "x": -5120,
+     "y": 144
+    },
+    {
+     "z": 1344,
+     "x": -4480,
+     "y": 168
+    },
+    {
+     "z": 1600,
+     "x": -4480,
+     "y": 200
+    },
+    {
+     "z": 1824,
+     "x": -5440,
+     "y": 224
+    },
+    {
+     "z": 2048,
+     "x": -3840,
+     "y": 256
+    },
+    {
+     "z": 672,
+     "x": -2880,
+     "y": 88
+    },
+    {
+     "z": 2048,
+     "x": -2880,
+     "y": 256
+    },
+    {
+     "z": 2048,
+     "x": 1920,
+     "y": 256
+    },
+    {
+     "z": 1600,
+     "x": 1920,
+     "y": 200
+    },
+    {
+     "z": 1600,
+     "x": 960,
+     "y": 200
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    }
+   ],
+   "vertexAddress": "0x774e",
+   "codeAddress": "0x7649"
+  },
+  {
+   "type": 31,
+   "name": "logoZone",
+   "vertices": [
+    {
+     "z": -2048,
+     "x": 4800,
+     "y": -256
+    },
+    {
+     "z": -2048,
+     "x": 2240,
+     "y": -256
+    },
+    {
+     "z": -1600,
+     "x": 3520,
+     "y": -200
+    },
+    {
+     "z": -224,
+     "x": 2240,
+     "y": -32
+    },
+    {
+     "z": -224,
+     "x": 4800,
+     "y": -32
+    },
+    {
+     "z": -672,
+     "x": 3520,
+     "y": -88
+    },
+    {
+     "z": -2048,
+     "x": 320,
+     "y": -256
+    },
+    {
+     "z": -224,
+     "x": 320,
+     "y": -32
+    },
+    {
+     "z": -1600,
+     "x": 1600,
+     "y": -200
+    },
+    {
+     "z": -1600,
+     "x": 960,
+     "y": -200
+    },
+    {
+     "z": -672,
+     "x": 960,
+     "y": -88
+    },
+    {
+     "z": -672,
+     "x": 1600,
+     "y": -88
+    },
+    {
+     "z": -2048,
+     "x": 0,
+     "y": -256
+    },
+    {
+     "z": -1120,
+     "x": -640,
+     "y": -144
+    },
+    {
+     "z": -2048,
+     "x": -2560,
+     "y": -256
+    },
+    {
+     "z": -1824,
+     "x": -4160,
+     "y": -224
+    },
+    {
+     "z": -1600,
+     "x": -3200,
+     "y": -200
+    },
+    {
+     "z": -1344,
+     "x": -3200,
+     "y": -168
+    },
+    {
+     "z": -1120,
+     "x": -3840,
+     "y": -144
+    },
+    {
+     "z": -896,
+     "x": -3200,
+     "y": -112
+    },
+    {
+     "z": -672,
+     "x": -3200,
+     "y": -88
+    },
+    {
+     "z": -448,
+     "x": -4160,
+     "y": -56
+    },
+    {
+     "z": -224,
+     "x": -2560,
+     "y": -32
+    },
+    {
+     "z": -1120,
+     "x": -1920,
+     "y": -144
+    },
+    {
+     "z": -224,
+     "x": 0,
+     "y": -32
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 23
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 24
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    }
+   ],
+   "vertexAddress": "0x77cd",
+   "codeAddress": "0x7661"
+  },
+  {
+   "type": 32,
+   "name": "saucer",
+   "vertices": [
+    {
+     "z": -240,
+     "x": 0,
+     "y": -40
+    },
+    {
+     "z": -160,
+     "x": 160,
+     "y": -40
+    },
+    {
+     "z": 0,
+     "x": 240,
+     "y": -40
+    },
+    {
+     "z": 160,
+     "x": 160,
+     "y": -40
+    },
+    {
+     "z": 240,
+     "x": 0,
+     "y": -40
+    },
+    {
+     "z": 160,
+     "x": -160,
+     "y": -40
+    },
+    {
+     "z": 0,
+     "x": -240,
+     "y": -40
+    },
+    {
+     "z": -160,
+     "x": -160,
+     "y": -40
+    },
+    {
+     "z": -960,
+     "x": 0,
+     "y": 80
+    },
+    {
+     "z": -680,
+     "x": 680,
+     "y": 80
+    },
+    {
+     "z": 0,
+     "x": 960,
+     "y": 80
+    },
+    {
+     "z": 680,
+     "x": 680,
+     "y": 80
+    },
+    {
+     "z": 960,
+     "x": 0,
+     "y": 80
+    },
+    {
+     "z": 680,
+     "x": -680,
+     "y": 80
+    },
+    {
+     "z": 0,
+     "x": -960,
+     "y": 80
+    },
+    {
+     "z": -680,
+     "x": -680,
+     "y": 80
+    },
+    {
+     "z": 0,
+     "x": 0,
+     "y": 280
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 16
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    }
+   ],
+   "vertexAddress": "0x3eb0",
+   "codeAddress": "0x75b5"
+  },
+  {
+   "type": 33,
+   "name": "supertank",
+   "vertices": [
+    {
+     "z": 1456,
+     "x": 368,
+     "y": -320
+    },
+    {
+     "z": -456,
+     "x": 552,
+     "y": -320
+    },
+    {
+     "z": -456,
+     "x": -552,
+     "y": -320
+    },
+    {
+     "z": 1456,
+     "x": -368,
+     "y": -320
+    },
+    {
+     "z": -456,
+     "x": 456,
+     "y": -92
+    },
+    {
+     "z": -456,
+     "x": -456,
+     "y": -92
+    },
+    {
+     "z": 1096,
+     "x": 0,
+     "y": -276
+    },
+    {
+     "z": -272,
+     "x": 272,
+     "y": -116
+    },
+    {
+     "z": -456,
+     "x": 272,
+     "y": -92
+    },
+    {
+     "z": -456,
+     "x": -272,
+     "y": -92
+    },
+    {
+     "z": -272,
+     "x": -272,
+     "y": -116
+    },
+    {
+     "z": -272,
+     "x": 184,
+     "y": 44
+    },
+    {
+     "z": -456,
+     "x": 184,
+     "y": 44
+    },
+    {
+     "z": -456,
+     "x": -184,
+     "y": 44
+    },
+    {
+     "z": -272,
+     "x": -184,
+     "y": 44
+    },
+    {
+     "z": 1280,
+     "x": 88,
+     "y": -44
+    },
+    {
+     "z": 88,
+     "x": 88,
+     "y": -44
+    },
+    {
+     "z": 88,
+     "x": -88,
+     "y": -44
+    },
+    {
+     "z": 1280,
+     "x": -88,
+     "y": -44
+    },
+    {
+     "z": 1280,
+     "x": 88,
+     "y": 0
+    },
+    {
+     "z": -88,
+     "x": 88,
+     "y": 0
+    },
+    {
+     "z": -88,
+     "x": -88,
+     "y": 0
+    },
+    {
+     "z": 1280,
+     "x": -88,
+     "y": 0
+    },
+    {
+     "z": -456,
+     "x": 0,
+     "y": 44
+    },
+    {
+     "z": -456,
+     "x": 0,
+     "y": 276
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 0
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 0
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 3
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 2
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 1
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 4
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 5
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 10
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 9
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 7
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 6
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 8
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 12
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 13
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 11
+    },
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 22
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 16
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 15
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 19
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 22
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 18
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 17
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 21
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 19
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 20
+    },
+    {
+     "cmd": 2,
+     "cmdName": "move",
+     "vertex": 23
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 14
+    },
+    {
+     "cmd": 4,
+     "cmdName": "draw",
+     "vertex": 24
+    }
+   ],
+   "vertexAddress": "0x3f17",
+   "codeAddress": "0x75ff",
+   "patched": "MAC:TR7OBJ draws only three of the barrel's four long edges; the top left one (vertices $13-$14) is added before the antenna's SBRITE 0E0 (notes 10.26, 2026-09-16)"
+  },
+  {
+   "type": 34,
+   "name": "(empty)",
+   "vertices": [],
+   "code": [],
+   "vertexAddress": "0x0",
+   "codeAddress": "0x0"
+  },
+  {
+   "type": 35,
+   "name": "(empty)",
+   "vertices": [],
+   "code": [],
+   "vertexAddress": "0x0",
+   "codeAddress": "0x0"
+  },
+  {
+   "type": 36,
+   "name": "splash0",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 52,
+     "y": -180
+    },
+    {
+     "z": 36,
+     "x": 36,
+     "y": -180
+    },
+    {
+     "z": 52,
+     "x": 0,
+     "y": -180
+    },
+    {
+     "z": 36,
+     "x": -36,
+     "y": -180
+    },
+    {
+     "z": 0,
+     "x": -52,
+     "y": -180
+    },
+    {
+     "z": -36,
+     "x": -36,
+     "y": -180
+    },
+    {
+     "z": -52,
+     "x": 0,
+     "y": -180
+    },
+    {
+     "z": -36,
+     "x": 36,
+     "y": -180
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3d28",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 37,
+   "name": "splash1",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 100,
+     "y": -200
+    },
+    {
+     "z": 72,
+     "x": 72,
+     "y": -200
+    },
+    {
+     "z": 100,
+     "x": 0,
+     "y": -200
+    },
+    {
+     "z": 72,
+     "x": -72,
+     "y": -200
+    },
+    {
+     "z": 0,
+     "x": -100,
+     "y": -200
+    },
+    {
+     "z": -72,
+     "x": -72,
+     "y": -200
+    },
+    {
+     "z": -100,
+     "x": 0,
+     "y": -200
+    },
+    {
+     "z": -72,
+     "x": 72,
+     "y": -200
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3d59",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 38,
+   "name": "splash2",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 152,
+     "y": -220
+    },
+    {
+     "z": 108,
+     "x": 108,
+     "y": -220
+    },
+    {
+     "z": 152,
+     "x": 0,
+     "y": -220
+    },
+    {
+     "z": 108,
+     "x": -108,
+     "y": -220
+    },
+    {
+     "z": 0,
+     "x": -152,
+     "y": -220
+    },
+    {
+     "z": -108,
+     "x": -108,
+     "y": -220
+    },
+    {
+     "z": -152,
+     "x": 0,
+     "y": -220
+    },
+    {
+     "z": -108,
+     "x": 108,
+     "y": -220
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3d8a",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 39,
+   "name": "splash3",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 200,
+     "y": -240
+    },
+    {
+     "z": 144,
+     "x": 144,
+     "y": -240
+    },
+    {
+     "z": 200,
+     "x": 0,
+     "y": -240
+    },
+    {
+     "z": 144,
+     "x": -144,
+     "y": -240
+    },
+    {
+     "z": 0,
+     "x": -200,
+     "y": -240
+    },
+    {
+     "z": -144,
+     "x": -144,
+     "y": -240
+    },
+    {
+     "z": -200,
+     "x": 0,
+     "y": -240
+    },
+    {
+     "z": -144,
+     "x": 144,
+     "y": -240
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3dbb",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 40,
+   "name": "splash4",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 252,
+     "y": -260
+    },
+    {
+     "z": 176,
+     "x": 176,
+     "y": -260
+    },
+    {
+     "z": 252,
+     "x": 0,
+     "y": -260
+    },
+    {
+     "z": 176,
+     "x": -176,
+     "y": -260
+    },
+    {
+     "z": 0,
+     "x": -252,
+     "y": -260
+    },
+    {
+     "z": -176,
+     "x": -176,
+     "y": -260
+    },
+    {
+     "z": -252,
+     "x": 0,
+     "y": -260
+    },
+    {
+     "z": -176,
+     "x": 176,
+     "y": -260
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3dec",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 41,
+   "name": "splash5",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 300,
+     "y": -280
+    },
+    {
+     "z": 212,
+     "x": 212,
+     "y": -280
+    },
+    {
+     "z": 300,
+     "x": 0,
+     "y": -280
+    },
+    {
+     "z": 212,
+     "x": -212,
+     "y": -280
+    },
+    {
+     "z": 0,
+     "x": -300,
+     "y": -280
+    },
+    {
+     "z": -212,
+     "x": -212,
+     "y": -280
+    },
+    {
+     "z": -300,
+     "x": 0,
+     "y": -280
+    },
+    {
+     "z": -212,
+     "x": 212,
+     "y": -280
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3e1d",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 42,
+   "name": "splash6",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 352,
+     "y": -300
+    },
+    {
+     "z": 264,
+     "x": 264,
+     "y": -300
+    },
+    {
+     "z": 352,
+     "x": 0,
+     "y": -300
+    },
+    {
+     "z": 264,
+     "x": -264,
+     "y": -300
+    },
+    {
+     "z": 0,
+     "x": -352,
+     "y": -300
+    },
+    {
+     "z": -264,
+     "x": -264,
+     "y": -300
+    },
+    {
+     "z": -352,
+     "x": 0,
+     "y": -300
+    },
+    {
+     "z": -264,
+     "x": 264,
+     "y": -300
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3e4e",
+   "codeAddress": "0x75f4"
+  },
+  {
+   "type": 43,
+   "name": "splash7",
+   "vertices": [
+    {
+     "z": 0,
+     "x": 400,
+     "y": -320
+    },
+    {
+     "z": 284,
+     "x": 284,
+     "y": -320
+    },
+    {
+     "z": 400,
+     "x": 0,
+     "y": -320
+    },
+    {
+     "z": 284,
+     "x": -284,
+     "y": -320
+    },
+    {
+     "z": 0,
+     "x": -400,
+     "y": -320
+    },
+    {
+     "z": -284,
+     "x": -284,
+     "y": -320
+    },
+    {
+     "z": -400,
+     "x": 0,
+     "y": -320
+    },
+    {
+     "z": -284,
+     "x": 284,
+     "y": -320
+    }
+   ],
+   "code": [
+    {
+     "cmd": 3,
+     "cmdName": "centreMove",
+     "vertex": 7
+    },
+    {
+     "cmd": 1,
+     "cmdName": "intensity",
+     "intensity": 10
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 0
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 1
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 2
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 3
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 4
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 5
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 6
+    },
+    {
+     "cmd": 0,
+     "cmdName": "dot",
+     "vertex": 7
+    }
+   ],
+   "vertexAddress": "0x3e7f",
+   "codeAddress": "0x75f4"
+  }
+ ]
+}

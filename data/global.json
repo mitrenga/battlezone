@@ -1,0 +1,6 @@
+{
+  "screen": {"width": 1024, "height": 768},
+  "playfieldWindow": {"left": -508, "bottom": -508, "right": 508, "top": 192},
+  "fullScreenWindow": {"left": -508, "bottom": -508, "right": 508, "top": 508},
+  "horizonY": 0
+}
