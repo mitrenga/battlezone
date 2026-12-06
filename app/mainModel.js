@@ -77,7 +77,7 @@ export class MainModel extends AbstractModel {
     this.frame = null;              // the last frame message
     this.drawnTick = -1;
     this.gameOver = false;
-    this.fps = {frames: 0, workerFrames: 0, since: false};
+    this.fps = {loops: 0, ticks: 0, messageDraws: 0, loopDraws: 0, since: false, lastTick: false};
     this.touches = {};              // identifier -> {lever: 'left'|'right'|false, y0, value} | {fire: true}
     this.levers = {left: 0, right: 0, fire: false};
     this.engineRev = -1;            // the engine's rev bit as last sent, -1 = not yet
@@ -284,7 +284,10 @@ export class MainModel extends AbstractModel {
     switch (data.id) {
       case 'frame':
         this.frame = data;
-        this.fps.workerFrames++;
+        if (this.fps.lastTick !== false && data.tick > this.fps.lastTick) {
+          this.fps.ticks += data.tick-this.fps.lastTick;
+        }
+        this.fps.lastTick = data.tick;
         this.app.score = data.score;
         this.screen = data.screen || 'game';
         this.initials = data.initials || false;
@@ -520,26 +523,27 @@ export class MainModel extends AbstractModel {
   } // pauseGame
 
   /**
-   * Dev-mode indicator "xx/yy FPS": frames drawn a second and 'frame'
-   * messages from the worker a second (the fixed 15.6 Hz game tick).
+   * Dev-mode indicator (R-045) "loops/ticks/message draws/loop draws FPS",
+   * all a second: passes of the display loop (requestAnimationFrame), ticks
+   * of the worker's world, pictures drawn on a worker message and pictures
+   * drawn by the loop (the game tick is a fixed 15.6 Hz).
    */
   updateFps(timestamp) {
     if (!this.fpsEntity) {
       return;
     }
-    this.fps.frames++;
+    this.fps.loops++;
     if (this.fps.since === false) {
       this.fps.since = timestamp;
       return;
     }
     var elapsed = timestamp-this.fps.since;
     if (elapsed >= 1000) {
-      var draw = Math.round(this.fps.frames*1000/elapsed);
-      var worker = Math.round(this.fps.workerFrames*10000/elapsed)/10;
-      var ticks = Math.round(this.fps.ticks*10000/elapsed)/10;
-      this.fpsEntity.setText(draw+'/'+worker+'/'+ticks+' FPS');
-      this.fps.frames = 0;
-      this.fps.workerFrames = 0;
+      this.fpsEntity.setText(Math.round(this.fps.loops*1000/elapsed)+'/'+Math.round(this.fps.ticks*10000/elapsed)/10+'/'+Math.round(this.fps.messageDraws*1000/elapsed)+'/'+Math.round(this.fps.loopDraws*1000/elapsed)+' FPS');
+      this.fps.loops = 0;
+      this.fps.ticks = 0;
+      this.fps.messageDraws = 0;
+      this.fps.loopDraws = 0;
       this.fps.since = timestamp;
     }
   } // updateFps
@@ -551,6 +555,7 @@ export class MainModel extends AbstractModel {
     }
     this.drawFrame();
     this.updateFps(timestamp);
+    this.fps.loopDraws++;
     this.drawModel();
   } // loopModel
 
